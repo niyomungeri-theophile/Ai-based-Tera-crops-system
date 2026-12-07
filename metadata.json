@@ -1,0 +1,6 @@
+{
+  "name": "TerraCrop — Soil Analysis & Crop Prediction Portal",
+  "description": "Frontend soil diagnostic and crop suitability prediction platform helping farmers choose optimal crops based on soil pH, NPK nutrients, moisture, texture, and climate conditions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
